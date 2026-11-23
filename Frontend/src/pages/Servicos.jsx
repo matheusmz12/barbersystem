@@ -77,16 +77,17 @@ function Servicos() {
             </button>
           );
         })}
-
+      </main>
+      <div className="m-5">
         <button
           type="button"
           disabled={!servicoSelecionado}
           onClick={() => navigate(`/barbeiros?servico=${servicoSelecionado}`)}
-          className="h-14 w-full rounded-2xl bg-azul text-white font-bold transition-colors hover:bg-blue-800 disabled:opacity-50 disabled:hover:bg-azul focus-visible:outline-2 focus-visible:outline-azul focus-visible:outline-offset-2 disabled:cursor-not-allowed"
+          className="h-14 w-full rounded-2xl bg-azul text-white font-bold transition-colors hover:bg-blue-800 disabled:opacity-50 disabled:hover:bg-azul focus-visible:outline-2 focus-visible:outline-azul focus-visible:outline-offset-2 disabled:cursor-not-allowed cursor-pointer"
         >
           Continuar
         </button>
-      </main>
+      </div>
     </div>
   );
 }
