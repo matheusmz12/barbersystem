@@ -82,7 +82,6 @@ function Barbeiros() {
       <main className="p-5 grid grid-cols-2 gap-3">
         {barbeiros.map((barbeiro) => {
           const selecionado = barbeiro.id === barbeiroSelecionado;
-
           return (
             <button
               key={barbeiro.id}
