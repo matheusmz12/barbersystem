@@ -1,6 +1,6 @@
 import { formatarDataIso } from "./formatarDataIso.js";
+import { NOMES_DIAS } from './diasDaSemana.js';
 
-const NOMES = ["Dom", "Seg", "Ter", "Qua", "Qui", "Sex", "Sáb"];
 
 export function gerarProximosDias(quantidade = 6) {
   const dias = [];
@@ -10,7 +10,7 @@ export function gerarProximosDias(quantidade = 6) {
     if (d.getDay() !== 0) {
       dias.push({
         data: formatarDataIso(d),
-        semana: NOMES[d.getDay()],
+        semana: NOMES_DIAS[d.getDay()],
         dia: d.getDate(),
       });
     }
